@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "nbdev_test"
+  site-url: "https://trinh82.github.io/nbdev_test"
+  description: "learn how to use nbdev"
+  repo-branch: main
+  repo-url: "https://github.com/trinh82/nbdev_test"
